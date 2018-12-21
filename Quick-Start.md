@@ -1,6 +1,3 @@
-Start at one of these places:
-
-
 ## Nuget
 
  ```
