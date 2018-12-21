@@ -3,11 +3,10 @@
  ```
     PM> Install-Package marta-csharp
 ```
-
-
-## Useage
+## API Key
 Obtain an API Key [here](https://www.itsmarta.com/developer-reg-rtt.aspx).
 
+## Useage
 ```csharp
 using Marta.Services;
 
